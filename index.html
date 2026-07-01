@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday 💙</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+
+<div class="sky"></div>
+
+<div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+<div class="cloud cloud3"></div>
+
+<div class="wave wave1"></div>
+<div class="wave wave2"></div>
+
+<div class="bubbles">
+
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+
+<!-- MUSIC -->
+
+<audio id="music" loop>
+
+<source src="assets/music.mp3" type="audio/mp3">
+
+</audio>
+
+<!-- LOADING -->
+
+<section id="loading">
+
+<div class="loader"></div>
+
+<h2>Preparing Your Surprise...</h2>
+
+</section>
+
+<!-- PIN -->
+
+<section id="pinPage" class="page">
+
+<div class="glass pinBox">
+
+<h1>🔒</h1>
+
+<h2>Masukkan PIN</h2>
+
+<p>
+
+pin nya tanggal jad eh tanggal lahir kamu, tanggal dan bulan pake 0, ga aku persulit aman aja 
+
+</p>
+
+<input
+type="password"
+maxlength="4"
+id="pin"
+placeholder="••••">
+
+<button id="pinBtn">
+
+Masuk
+
+</button>
+
+</div>
+
+</section>
+
+<!-- HOME -->
+
+<section id="home" class="page hidden">
+
+<div class="hero">
+
+<img
+src="assets/cover.jpg"
+class="cover">
+
+<h1>
+
+Happy Birthday🥳🎉
+
+</h1>
+
+<h2>
+
+Vinarthi Alta Negara 💙
+
+</h2>
+
+<p>
+
+Hari ini hari yang spesial banget buat kamu, makanya aku sengaja nyiapin sedikit hal kecil ini disini, ya walaupun aku ngasihnya rada telat ya wkwk, dan ini juga ga seberapa, tapi semoga bisa bikin kamu senyum senyum sendiri ya liatnya, selamat menikmati, Enjoy 🎉🥳💜 
+
+</p>
+
+<button id="startBtn">
+
+Mulai
+
+<i class="fa-solid fa-arrow-right"></i>
+
+</button>
+
+</div>
+
+</section>
+
+<!-- MENU -->
+
+<section id="menu" class="page hidden">
+
+<h2>
+
+Pilih Menu
+
+</h2>
+
+<p>
+
+Kamu bisa pilih bebas
+atau tekan Lanjut
+untuk melihat semuanya
+secara berurutan kok aku ga maksa wkwk
+
+</p>
+
+<div class="menuGrid">
+
+<div class="menuCard"
+data-page="gallery">
+
+<i class="fa-solid fa-images"></i>
+
+<h3>Photo Dump</h3>
+
+</div>
+
+<div class="menuCard"
+data-page="letter">
+
+<i class="fa-solid fa-envelope-open-text"></i>
+
+<h3>Letter</h3>
+
+</div>
+
+<div class="menuCard"
+data-page="love">
+
+<i class="fa-solid fa-heart"></i>
+
+<h3>Love Meter</h3>
+
+</div>
+
+<div class="menuCard"
+data-page="dress">
+
+<i class="fa-solid fa-shirt"></i>
+
+<h3>Dresscode</h3>
+
+</div>
+
+<div class="menuCard"
+data-page="ending">
+
+<i class="fa-solid fa-gift"></i>
+
+<h3>Ending</h3>
+
+</div>
+
+</div>
+
+<div class="navButton">
+
+<button class="next"
+data-next="gallery">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+<!-- PHOTO DUMP -->
+
+<section id="gallery" class="page hidden">
+
+<div class="topBar">
+
+<button class="backMenu">
+<i class="fa-solid fa-house"></i>
+</button>
+
+<h2>Photo Dump 📸</h2>
+
+</div>
+
+<div class="galleryGrid">
+
+<img src="assets/photo1.jpg" class="galleryImg">
+<img src="assets/photo2.jpg" class="galleryImg">
+<img src="assets/photo3.jpg" class="galleryImg">
+<img src="assets/photo4.jpg" class="galleryImg">
+<img src="assets/photo5.jpg" class="galleryImg">
+<img src="assets/photo6.jpg" class="galleryImg">
+
+</div>
+
+<div class="bottomNav">
+
+<button class="prev" data-prev="menu">
+
+← Kembali
+
+</button>
+
+<button class="next" data-next="letter">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+
+<!-- LETTER -->
+
+<section id="letter" class="page hidden">
+
+<div class="topBar">
+
+<button class="backMenu">
+<i class="fa-solid fa-house"></i>
+</button>
+
+<h2>Letter 💌</h2>
+
+</div>
+
+<div class="envelope">
+
+<div class="letterPaper">
+
+<h3>Untuk Kamu 💙</h3>
+
+<p>
+
+Happy Birthday.
+
+Terima kasih sudah menjadi orang
+baik selama ini.
+
+Semoga semua doa, harapan,
+dan impianmu satu per satu
+bisa terwujud.
+
+Tetap jadi diri sendiri,
+tetap tersenyum,
+dan jangan lupa bahagia.
+
+Aku senang bisa mengenalmu.
+
+💙
+
+</p>
+
+</div>
+
+</div>
+
+<div class="bottomNav">
+
+<button class="prev" data-prev="gallery">
+
+← Kembali
+
+</button>
+
+<button class="next" data-next="love">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+
+<!-- IMAGE MODAL -->
+
+<div id="imageModal" class="hidden">
+
+<span id="closeImage">
+
+<i class="fa-solid fa-xmark"></i>
+
+</span>
+
+<img id="previewImage">
+
+</div>
+<!-- LOVE METER -->
+
+<section id="love" class="page hidden">
+
+<div class="topBar">
+
+<button class="backMenu">
+<i class="fa-solid fa-house"></i>
+</button>
+
+<h2>Love Meter 💙</h2>
+
+</div>
+
+<div class="loveBox">
+
+<div class="loveCircle">
+
+<svg>
+
+<circle cx="110" cy="110" r="90"></circle>
+
+<circle
+id="progressCircle"
+cx="110"
+cy="110"
+r="90">
+</circle>
+
+</svg>
+
+<div class="loveText">
+
+<span id="lovePercent">
+0%
+</span>
+
+<p>Forever</p>
+
+</div>
+
+</div>
+
+<h3>Terima Kasih Untuk Semuanya 💙</h3>
+
+<p>
+ekhem ekhem aman ye aku kasih ginian, pacar kamu ga marah kan haha, ya yang pasti pacar kamu ngasih yang lebih lebih dari ini yakan yakali engga eaaaa.
+ya meskipun jalan kita udh beda sekarang, ciailahhh beda padahal mah hahaha aku masih mikir kenapa dulu aku gitu ya, mungkin sampe sekarang si wkwk.
+aku tetep bersyukur kamu pernah jadi ekhem dari aku ahahaha.
+semoga kamu selalu di penuh kebahagiaan, kesuksesan, dan di kelilingi manusia manusia baik sama kamu ya, take care love more adikkkkkk. hehe gada emoji gatau mau emoji apa.
+</p>
+
+</div>
+
+<div class="bottomNav">
+
+<button class="prev" data-prev="letter">
+
+← Kembali
+
+</button>
+
+<button class="next" data-next="dress">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+
+<!-- DRESSCODE -->
+
+<section id="dress" class="page hidden">
+
+<div class="topBar">
+
+<button class="backMenu">
+<i class="fa-solid fa-house"></i>
+</button>
+
+<h2>Dresscode 👕</h2>
+
+</div>
+
+<div class="dressCard">
+
+<div class="dressIcon">
+👕
+</div>
+
+<h3>Biru Langit</h3>
+
+<p>
+dres pokonya dres gatau ah aku wkwk
+</p>
+
+<div class="dressIcon">
+🤍
+</div>
+
+<h3>Putih</h3>
+
+<p>
+Rok Putih, eh bagusnya dres jadi cantik pasti kamu, bukan jadi cantik deng tapi tambah cantik.
+</p>
+
+<div class="dressIcon">
+👟
+</div>
+
+<h3>nyeker aja biar kya princes</h3>
+
+</div>
+
+<div class="bottomNav">
+
+<button class="prev" data-prev="love">
+
+← Kembali
+
+</button>
+
+<button class="next" data-next="ending">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ENDING -->
+
+<section id="ending" class="page hidden">
+
+<div class="endingCard">
+
+<h1>🎉</h1>
+
+<h2>
+
+Happy Birthday
+
+</h2>
+
+<p>
+
+Semoga semua doa, harapan, dan cita cita yang kamu semogakan di umur baru ini di kabulkan satu persatu, gaboleh sekaligus nanti sombong gabaik, oke?
+makasih banyak juga udah mau buka hal receh ya yang aku buat ini sampe halaman terakhir meskipun keadaanya udah ya ehehe apasih maaf ya.
+aku tulus berharap kamu selalu selaluuuuu bahagia, sehat, dan sukses terus kedepannyaa yaa, happy birthday adikk🎉🎉🎉🎉🎉🎉🎉🥳🥳🥳✨✨
+
+💙
+
+</p>
+
+<button id="replay">
+
+<i class="fa-solid fa-rotate"></i>
+
+Lihat Lagi
+
+</button>
+
+</div>
+
+<div class="bottomNav">
+
+<button class="prev" data-prev="dress">
+
+← Kembali
+
+</button>
+
+</div>
+
+</section>
+
+</body>
+
+<script src="script.js"></script>
+
+</html>
